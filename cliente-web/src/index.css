@@ -1,0 +1,136 @@
+/* ===== Reset básico ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  background-color: #f6f8fa;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ===== Navbar ===== */
+nav {
+  background-color: #1e293b !important;
+  padding: 0.8rem 1.5rem;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav a {
+  color: #f1f5f9 !important;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+nav a:hover {
+  color: #38bdf8 !important;
+}
+
+/* ===== Contenedor principal ===== */
+.container {
+  max-width: 900px;
+  margin: 2rem auto;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  text-align: center; /* centra todo dentro */
+}
+
+/* ===== Títulos ===== */
+h1, h2, h3 {
+  color: #1e293b !important;
+  margin-bottom: 1.2rem;
+  text-align: center;  /* centrado */
+}
+
+h2 {
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 0.3rem;
+}
+
+/* ===== Formularios ===== */
+form {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;  /* centra horizontal */
+  align-items: center;       /* centra vertical */
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+input,
+select {
+  padding: 0.6rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  outline: none;
+  min-width: 150px;
+  text-align: center; /* texto centrado dentro del input */
+}
+
+input:focus,
+select:focus {
+  border-color: #38bdf8;
+  box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.3);
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s ease;
+}
+
+button:hover {
+  background: #1e40af;
+}
+
+/* ===== Listas ===== */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto;
+  text-align: center;   /* centra ítems */
+}
+
+ul li {
+  margin: 0.5rem 0;
+}
+
+/* ===== Tablas ===== */
+table {
+  margin: 1rem auto;
+  width: auto;
+  border-collapse: collapse;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+table th {
+  background: #f1f5f9;
+  text-align: center;   /* cabecera centrada */
+  padding: 0.75rem;
+  font-weight: 600;
+}
+
+table td {
+  padding: 0.75rem;
+  border-top: 1px solid #e2e8f0;
+  text-align: center;   /* contenido centrado */
+}
+
+table tr:nth-child(even) {
+  background: #f9fafb;
+}

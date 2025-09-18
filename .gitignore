@@ -1,0 +1,32 @@
+# --- Node.js / Backend ---
+servidor/node_modules/
+servidor/.env
+servidor/.env.local
+servidor/npm-debug.log*
+servidor/yarn-debug.log*
+servidor/yarn-error.log*
+
+# --- React / Frontend ---
+cliente-web/node_modules/
+cliente-web/dist/
+cliente-web/.env
+cliente-web/.env.local
+cliente-web/npm-debug.log*
+cliente-web/yarn-debug.log*
+cliente-web/yarn-error.log*
+
+# --- Logs ---
+*.log
+logs
+*.log.*
+npm-debug.log*
+
+# --- OS / Editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- General ---
+.env
+.env.local
